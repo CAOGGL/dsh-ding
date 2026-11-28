@@ -33,6 +33,10 @@
     "dsh-plugin"
   ],
   "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0",
+    "dsh": ">=0.2.0-rc.2"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/CAOGGL/dsh-ding.git"
@@ -48,6 +52,13 @@
         "@deepseek-ai/dsh-client-ui-conversation"
       ],
       "platform": "web"
+    },
+    "compatibility": {
+      "dshReleases": {
+        "0.2.1-rc.1": "unknown",
+        "0.2.1-rc.2": "unknown",
+        "0.2.1-rc.3": "compatible"
+      }
     }
   }
 }
